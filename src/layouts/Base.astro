@@ -1,7 +1,7 @@
 ---
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
-import { SITE_NAME, ORG_NAME, LOGO, SOCIAL, cleanPath, absolute, jsonLd } from "../site";
+import { SITE_NAME, FULL_NAME, ORG_NAME, LOGO, SOCIAL, cleanPath, absolute, jsonLd } from "../site";
 
 interface Props {
   title: string;
@@ -27,7 +27,7 @@ const organization = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: ORG_NAME,
-  alternateName: SITE_NAME,
+  alternateName: [SITE_NAME, FULL_NAME, "Youth to Opportunities"],
   url: absolute("/", Astro.site),
   logo: absolute(LOGO, Astro.site),
   sameAs: SOCIAL,

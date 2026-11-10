@@ -1,5 +1,7 @@
 // Site-wide facts used in meta tags and structured data. Keep SOCIAL in step with public/assets/social.js.
 export const SITE_NAME = "Y2O";
+/** Full brand name, matching the domain; used in structured data so search engines connect it to "Y2O". */
+export const FULL_NAME = "Youth2Opportunities";
 export const ORG_NAME = "Y2O Growth Inc.";
 export const LOGO = "/assets/y2o-logo.png";
 export const SOCIAL = [

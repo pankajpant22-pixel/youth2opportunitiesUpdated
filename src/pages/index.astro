@@ -1,9 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
+import { SITE_NAME, FULL_NAME, absolute } from "../site";
+
+// WebSite schema: tells Google which name to show for the site in results.
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: FULL_NAME,
+  alternateName: SITE_NAME,
+  url: absolute("/", Astro.site),
+};
 import "../styles/pages/index.css";
 ---
 
-<Base title={"Y2O · Every effort matters"} description={"Y2O is the student-owned verified growth record for Canadian high schoolers. Track what you do, confirm it with the people who saw the work, carry it forward."}>
+<Base title={"Youth2Opportunities (Y2O) · Verified Student Record"} description={"Youth2Opportunities (Y2O) helps Ontario high school students track volunteer hours, jobs and activities, get them verified, and carry one record forward."} schema={[website]}>
 <header class="hero">
   <div class="wrap">
     <span class="tag rv">Student-owned growth record</span>
@@ -13,7 +23,8 @@ import "../styles/pages/index.css";
       ><span>Carry it forward</span>
     </div>
     <p class="sub rv d2">
-      One trusted record for what students do beyond grades.
+      Youth2Opportunities (Y2O) is one trusted record for what students do
+      beyond grades: volunteer hours, jobs, clubs and more.
     </p>
     <div class="actions rv d3">
       <a class="btn btn-primary" href="contact.html">Create your account</a>
