@@ -1,5 +1,36 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [{ "source": "/blog-:slug", "destination": "/blog/:slug", "permanent": true }]
+  "redirects": [
+    {
+      "source": "/blog-:slug",
+      "destination": "/insights/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/insights",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/insights",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/insights/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/research",
+      "destination": "/insights/research",
+      "permanent": true
+    },
+    {
+      "source": "/research.html",
+      "destination": "/insights/research",
+      "permanent": true
+    }
+  ]
 }

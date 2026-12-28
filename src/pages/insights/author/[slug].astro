@@ -38,13 +38,13 @@ const person = {
 <Base
   title={`${author.name} · Y2O Blog`}
   description={description}
-  current="/blog"
+  current="/insights"
   noindex={posts.length === 0}
   schema={[
     person,
     breadcrumbs(
       [
-        { name: "Blog", path: "/blog" },
+        { name: "Insights", path: "/insights" },
         { name: author.name, path },
       ],
       Astro.site,
@@ -55,7 +55,7 @@ const person = {
     <div class="wrap author-head">
       {photo && <img class="author-photo rv" src={photo.src} width="120" height="120" alt="" />}
       <div>
-        <nav class="tag rv" aria-label="Breadcrumb"><a href="/blog">Blog</a> / Author</nav>
+        <nav class="tag rv" aria-label="Breadcrumb"><a href="/insights">Insights</a> / Author</nav>
         <h1 class="rv d1">{author.name}</h1>
         {author.role && <p class="author-role rv d1">{author.role}</p>}
         {author.bio && <p class="sub rv d2">{author.bio}</p>}

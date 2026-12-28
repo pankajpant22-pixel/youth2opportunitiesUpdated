@@ -10,7 +10,7 @@ export const post = defineType({
       name: "slug",
       type: "slug",
       options: { source: "title", maxLength: 96 },
-      description: "The URL: /blog/<slug>. Changing it later needs a redirect from the old one.",
+      description: "The URL: /insights/<slug>. Changing it later needs a redirect from the old one.",
       validation: (r) =>
         r
           .required()

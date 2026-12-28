@@ -23,12 +23,12 @@ const description =
 <Base
   title={`${category.title} · Y2O Blog`}
   description={description}
-  current="/blog"
+  current="/insights"
   noindex={posts.length === 0}
   schema={[
     breadcrumbs(
       [
-        { name: "Blog", path: "/blog" },
+        { name: "Insights", path: "/insights" },
         { name: category.title, path: categoryHref(category.slug) },
       ],
       Astro.site,
@@ -37,7 +37,7 @@ const description =
 >
   <header class="hero" style="padding-bottom: 60px">
     <div class="wrap">
-      <nav class="tag rv" aria-label="Breadcrumb"><a href="/blog">Blog</a> / Category</nav>
+      <nav class="tag rv" aria-label="Breadcrumb"><a href="/insights">Insights</a> / Category</nav>
       <h1 class="rv d1">{category.title}</h1>
       {category.description && <p class="sub rv d2">{category.description}</p>}
     </div>

@@ -6,7 +6,7 @@ export const ORG_NAME = "Y2O Growth Inc.";
 export const LOGO = "/assets/y2o-logo.png";
 export const SOCIAL = [
   "https://www.instagram.com/youth2opportunities/",
-  "https://www.facebook.com/share/14rFLufJvhd/",
+  "https://www.facebook.com/youth2opportunities",
   "https://www.linkedin.com/company/youth-to-opportunities/",
 ];
 

@@ -71,7 +71,7 @@ const schema: object[] = [
   },
   breadcrumbs(
     [
-      { name: "Blog", path: "/blog" },
+      { name: "Insights", path: "/insights" },
       ...(category ? [{ name: category.title, path: categoryHref(category.slug) }] : []),
       { name: post.title, path: postHref(post.slug) },
     ],
@@ -96,7 +96,7 @@ const schema: object[] = [
 <Base
   title={title}
   description={description}
-  current="/blog"
+  current="/insights"
   type="article"
   canonical={post.seo?.canonicalUrl}
   image={shareImage}
@@ -106,7 +106,7 @@ const schema: object[] = [
   <article class="article">
     <header class="wrap article-head">
       <nav class="back" aria-label="Breadcrumb">
-        <a href="/blog">Blog</a>{category && <> / <a href={categoryHref(category.slug)}>{category.title}</a></>}
+        <a href="/insights">Insights</a>{category && <> / <a href={categoryHref(category.slug)}>{category.title}</a></>}
       </nav>
       <h1>{post.title}</h1>
       <p class="meta">
