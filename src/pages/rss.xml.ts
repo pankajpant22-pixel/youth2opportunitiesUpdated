@@ -7,7 +7,7 @@ const xml = (s: string) =>
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = indexable(await getPosts()).slice(0, 50);
-  const blog = absolute("/blog", site);
+  const blog = absolute("/insights", site);
 
   const items = posts
     .map((p) => {

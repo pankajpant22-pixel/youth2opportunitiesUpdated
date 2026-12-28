@@ -85,9 +85,9 @@ export const getCategories = () =>
 export const getAuthors = () =>
   client.fetch<Author[]>(`*[_type == "author" && defined(slug.current)] | order(name asc) { ${AUTHOR} }`);
 
-export const postHref = (slug: string) => `/blog/${slug}`;
-export const categoryHref = (slug: string) => `/blog/category/${slug}`;
-export const authorHref = (slug: string) => `/blog/author/${slug}`;
+export const postHref = (slug: string) => `/insights/${slug}`;
+export const categoryHref = (slug: string) => `/insights/category/${slug}`;
+export const authorHref = (slug: string) => `/insights/author/${slug}`;
 
 /** Posts that are listed and indexed (noIndex posts are still built, but kept out of lists, sitemap and RSS). */
 export const indexable = (posts: Post[]) => posts.filter((p) => !p.seo?.noIndex);
@@ -119,4 +119,4 @@ export const summary = (p: Post) =>
   p.excerpt ?? (p.text.length > 180 ? p.text.slice(0, 180).trimEnd() + "…" : p.text);
 
 export const formatDate = (d: string | null) =>
-  d ? new Date(d).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" }) : "";
+  d ? new Date(d).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "America/Toronto" }) : "";

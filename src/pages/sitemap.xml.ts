@@ -4,7 +4,7 @@ import { absolute } from "../site";
 
 // Every top-level page in src/pages except the 404, plus the blog's posts, categories and authors.
 // Categories and authors with no listed posts are noindex, so they're left out here too.
-const pages = Object.keys(import.meta.glob("./*.astro"))
+const pages = Object.keys(import.meta.glob(["./*.astro", "./insights/research.astro"]))
   .map((f) => f.replace(/^\.\/(.*)\.astro$/, "$1"))
   .filter((name) => name !== "404")
   .map((name) => (name === "index" ? "/" : `/${name}`));

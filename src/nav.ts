@@ -4,8 +4,7 @@ export const NAV_ITEMS = [
   { href: "/parents", label: "Parents" },
   { href: "/partners", label: "Partners" },
   { href: "/institutions", label: "Institutions" },
-  { href: "/opportunities", label: "Opportunities" },
-  { href: "/research", label: "Insights" },
-  { href: "/blog", label: "Blog" },
+  { href: "/opportunities", label: "Growth Opportunities" },
+  { href: "/insights", label: "Insights" },
   { href: "/about", label: "About" },
 ];

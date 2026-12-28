@@ -5,7 +5,7 @@
    ============================================================ */
 var Y2O_SOCIAL = {
   instagram: 'https://www.instagram.com/youth2opportunities/',
-  facebook:  'https://www.facebook.com/share/14rFLufJvhd/',
+  facebook:  'https://www.facebook.com/youth2opportunities',
   linkedin:  'https://www.linkedin.com/company/youth-to-opportunities/',
   tiktok:    ''
 };

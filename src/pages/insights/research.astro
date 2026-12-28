@@ -1,20 +1,20 @@
 ---
-import Base from "../layouts/Base.astro";
-import Reveal from "../components/Reveal.astro";
-import "../styles/base.css";
-import "../styles/pages/research.css";
+import Base from "../../layouts/Base.astro";
+import Reveal from "../../components/Reveal.astro";
+import "../../styles/base.css";
+import "../../styles/pages/research.css";
 ---
 
-<Base title={"Research · Y2O"} description={"The public data behind Y2O: grades compressing, skills shifting, youth pathways under pressure. Every number links to its source."} current="/research">
+<Base title={"Research · Insights · Y2O"} description={"The public data behind Y2O: grades compressing, skills shifting, youth pathways under pressure. Every number links to its source."} current="/insights">
 <header class="hero" style="padding-bottom: 90px">
   <div class="wrap">
-    <span class="tag rv">Research base</span>
+    <span class="tag rv"><a href="/insights" style="color:inherit">Insights</a> / Research</span>
     <h1 class="rv d1">
       The numbers shaping <em>youth, school, and work</em>
     </h1>
     <p class="sub rv d2">
-      Y2O is a product, not a study. Every claim on this site links to a
-      public source.
+      Y2O is a product, not a study. Every number here links to its public
+      source.
     </p>
     <div class="actions rv d3">
       <a class="btn btn-primary" href="contact.html">Create your account</a
@@ -128,17 +128,17 @@ import "../styles/pages/research.css";
       <div class="rv">
         <p class="body">
           Twenty years ago the average admitted student at UBC had 70%.
-          Today it's 87%. The same shift shows up at most major Canadian
-          universities.
+          Today it's 87%.
         </p>
         <p class="quote">
-          When the top quarter of grades all look the same, the record has
-          to separate them.
+          When top grades cluster together, other evidence has to do more of
+          the work.
         </p>
         <p class="body">
-          Universities now adjust grades by school and look harder at
-          confirmed work. Employers do the same. The record has to start
-          earlier.
+          Some programs adjust for differences between schools. Waterloo
+          Engineering is one. When marks cluster at the top, what students do
+          outside class matters more, and we think it deserves a better
+          record.
         </p>
       </div>
       <div
@@ -163,9 +163,9 @@ import "../styles/pages/research.css";
   <div class="wrap">
     <div class="head rv">
       <span class="tag">The grades problem</span>
-      <h2 class="h2">Why grades alone no longer work</h2>
+      <h2 class="h2">Why grades alone tell less than they used to</h2>
       <p class="lead">
-        The data has moved in one direction for two decades.
+        At UBC, the entrance average has risen for two decades.
       </p>
     </div>
     <div class="trio">
@@ -188,7 +188,7 @@ import "../styles/pages/research.css";
         <div class="k">+17</div>
         <span class="kl">UBC entrance grade, 20 years</span>
         <h4>Grade inflation</h4>
-        <p>From 70% to 87%. The same trend shows up across Canada.</p>
+        <p>From 70% to 87% over twenty years.</p>
         <a
           href="https://www.fraserinstitute.org/commentary/grade-inflation-gives-students-false-sense-of-their-academic-abilities"
           target="_blank"
@@ -208,7 +208,8 @@ import "../styles/pages/research.css";
     </div>
     <p class="short rv">
       <b>The short version:</b> grades went up, measured achievement went
-      down. The record students build outside class fills the gap.
+      down. That gap is why we think what students do outside class
+      deserves a better record.
     </p>
   </div>
 </section>

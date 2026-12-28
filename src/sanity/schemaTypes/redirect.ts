@@ -1,15 +1,15 @@
 import { defineField, defineType } from "sanity";
 
 const path = (r: any) =>
-  r.required().custom((v?: string) => !v || v.startsWith("/") || "Start with /, e.g. /blog/old-slug");
+  r.required().custom((v?: string) => !v || v.startsWith("/") || "Start with /, e.g. /insights/old-slug");
 
 export const redirect = defineType({
   name: "redirect",
   title: "Redirect",
   type: "document",
   fields: [
-    defineField({ name: "from", type: "string", description: "Old path, e.g. /blog/old-slug", validation: path }),
-    defineField({ name: "to", type: "string", description: "New path, e.g. /blog/new-slug", validation: path }),
+    defineField({ name: "from", type: "string", description: "Old path, e.g. /insights/old-slug", validation: path }),
+    defineField({ name: "to", type: "string", description: "New path, e.g. /insights/new-slug", validation: path }),
     defineField({
       name: "permanent",
       type: "boolean",
